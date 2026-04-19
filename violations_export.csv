@@ -1,0 +1,4 @@
+id,timestamp,plate_number,violation_type,confidence,frame_image,plate_image,ocr_raw,status
+3,2026-04-19 12:23:00,Unknown,No Seat Belt,0.7268,/content/drive/MyDrive/SeatBeltViolations/images/frame_20260419_122300_571509.jpg,/content/drive/MyDrive/SeatBeltViolations/plate_crops/plate_20260419_122300_571509.jpg,,Pending
+2,2026-04-19 12:21:13,Unknown,No Seat Belt,0.7268,/content/drive/MyDrive/SeatBeltViolations/images/frame_20260419_122113_104385.jpg,/content/drive/MyDrive/SeatBeltViolations/plate_crops/plate_20260419_122113_104385.jpg,,Pending
+1,2026-04-19 12:19:29,Unknown,No Seat Belt,0.7268,/content/drive/MyDrive/SeatBeltViolations/images/frame_20260419_121929_190828.jpg,/content/drive/MyDrive/SeatBeltViolations/plate_crops/plate_20260419_121929_190828.jpg,,Pending
